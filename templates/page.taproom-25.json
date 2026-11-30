@@ -84,8 +84,8 @@
           "settings": {
             "image": "shopify://shop_images/Lit_Fantail_-_1.jpg",
             "caption": "",
-            "heading": "Tancat durant el novembre",
-            "text": "<p>Us recordem que el Taproom estarà tancat durant tot el mes de novembre i que tornarà a obrir el dissabte 5 de desembre, de 12:00 a 18:00.</p>",
+            "heading": "Horaris del Taproom - Desembre i gener",
+            "text": "<p>Desembre</p><ul><li>Dissabte 5 · 12:00-18:00</li><li>Diumenge 6 · 12:00-18:00</li><li>Dissabte 12 · 12:00-18:00 · Mercat de Nadal</li><li>Diumenge 13 · 12:00-18:00</li><li>Dissabte 19 · 12:00-18:00</li><li>Diumenge 20 · 12:00-18:00</li><li>Dissabte 26 · Tancat</li><li>Diumenge 27 · Tancat</li></ul><p>Gener</p><ul><li>Divendres 1 · 12:00-18:00</li><li>Dissabte 2 · 12:00-18:00</li><li>Diumenge 3 · 12:00-18:00</li><li>Dissabte 9 · 12:00-18:00</li><li>Diumenge 10 · 12:00-18:00</li></ul>",
             "button_label": "",
             "button_link": ""
           }
@@ -165,7 +165,7 @@
         "text_zU9tRV": {
           "type": "text",
           "settings": {
-            "text": "<p>Si us plau, tingues en compte: Els horaris canvien segons la temporada i s’actualitzen mensualment.<br/>Les nostres cerveses estan disponibles per emportar en llaunes de 440 ml i ampolles reutilitzables de 946 ml.<br/>La botiga està oberta de dilluns a divendres, de 10:00 a 18:00, així com durant els horaris del Taproom.</p>"
+            "text": "<p>Tingueu en compte</p><p>Els nostres horaris canvien segons la temporada i s'actualitzen mensualment.</p><p>Les nostres cerveses també estan disponibles per emportar en llaunes de 440 ml i ampolles reutilitzables de 946 ml. La botiga està oberta de dilluns a divendres, de 09:00 a 17:00, així com durant els horaris d'obertura del Taproom indicats més amunt.</p>"
           }
         }
       },
