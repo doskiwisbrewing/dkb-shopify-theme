@@ -172,6 +172,11 @@
         "type": "shopify://apps/sendwill-email-popups/blocks/app/a5670cf8-5705-4b01-ad9e-447033feae26",
         "disabled": true,
         "settings": {}
+      },
+      "3529543639903047688": {
+        "type": "shopify://apps/search-discovery-ai/blocks/search-embed/019b988c-7ca6-7e67-ac65-452d53421f85",
+        "disabled": true,
+        "settings": {}
       }
     },
     "color_schemes": {
