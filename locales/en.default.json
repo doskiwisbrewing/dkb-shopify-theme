@@ -178,6 +178,7 @@
             },
             "share": "Share this product",
             "sold_out": "Sold out",
+            "taproom_only": "Taproom only",
             "unavailable": "Unavailable",
             "vendor": "Vendor",
             "value_unavailable": "{{ option_value }} - Unavailable",

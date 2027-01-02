@@ -1,0 +1,19 @@
+{% comment %}
+  Text shown when a product can't be bought online.
+  Products in taproom_only_ids are sold at the taproom only, so they say that instead of "Sold out".
+
+  Accepts:
+  - product: {Object} Product Liquid object
+
+  Usage:
+  {% render 'sold-out-label', product: product %}
+{% endcomment %}
+{%- liquid
+  assign taproom_only_ids = '15705743622483' | split: ','
+  assign product_id = product.id | append: ''
+  if taproom_only_ids contains product_id
+    echo 'products.product.taproom_only' | t
+  else
+    echo 'products.product.sold_out' | t
+  endif
+-%}

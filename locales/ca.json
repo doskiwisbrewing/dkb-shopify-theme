@@ -3093,6 +3093,7 @@
       },
       "share": "Compartir aquest producte",
       "sold_out": "Esgotat",
+      "taproom_only": "Només al taproom",
       "vendor": "Proveïdor",
       "video_exit_message": "{{ title }} obre el vídeo en pantalla completa a la mateixa finestra.",
       "xr_button": "Veure al teu espai",
